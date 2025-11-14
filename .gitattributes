@@ -1,46 +1,17 @@
-# -------------------------
-# Default behavior
-# -------------------------
-* text=auto
-
-# -------------------------
-# Node / JavaScript
-# -------------------------
+# Ensure all JS, JSON, HTML, CSS, and config files use LF
 *.js     text eol=lf
 *.jsx    text eol=lf
 *.ts     text eol=lf
 *.tsx    text eol=lf
 *.json   text eol=lf
 *.css    text eol=lf
-*.scss   text eol=lf
 *.html   text eol=lf
-
-# -------------------------
-# YAML / Docker / Config
-# -------------------------
-*.yml    text eol=lf
-*.yaml   text eol=lf
-Dockerfile text eol=lf
-*.env    text eol=lf
-
-# -------------------------
-# Markdown / Docs
-# -------------------------
 *.md     text eol=lf
-*.txt    text eol=lf
 
-# -------------------------
-# Ignore binary files (keep Git from touching)
-# -------------------------
+# Ignore binary files (no line ending conversion)
 *.png    binary
 *.jpg    binary
-*.jpeg   binary
 *.gif    binary
 *.ico    binary
-*.pdf    binary
-
-# -------------------------
-# Shell scripts
-# -------------------------
-*.sh     text eol=lf
-*.bash   text eol=lf
+*.zip    binary
+*.exe    binary
